@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="BettingButtonResource" load_steps=8 format=3 uid="uid://b3biox05fe6ua"]
+
+[ext_resource type="Script" path="res://Scripts/BettingButtonResource.gd" id="1_44i4v"]
+[ext_resource type="Texture2D" uid="uid://b68rl6ncvo38m" path="res://Assets/Character/Catigern/Catigern_up.png" id="1_n1onf"]
+[ext_resource type="Texture2D" uid="uid://d3ee7bxn5ft0j" path="res://Assets/Character/Chomer/chomer_up.png" id="2_x6ush"]
+[ext_resource type="Texture2D" uid="uid://c0m25y6blj6rm" path="res://Assets/Character/Juno/Juno_up.png" id="3_gakjc"]
+[ext_resource type="Texture2D" uid="uid://dhh8bcogf06e" path="res://Assets/Character/Kingston/kingston_up.png" id="4_0iecn"]
+[ext_resource type="Texture2D" uid="uid://5jdvjk851of8" path="res://Assets/Character/Sergei/Sergei_up.png" id="5_altbh"]
+[ext_resource type="Texture2D" uid="uid://b46vfq3ormj4v" path="res://Assets/Character/Test/test_sprite_up.png" id="6_7ms3n"]
+
+[resource]
+script = ExtResource("1_44i4v")
+image_array = Array[Texture2D]([ExtResource("1_n1onf"), ExtResource("2_x6ush"), ExtResource("3_gakjc"), ExtResource("4_0iecn"), ExtResource("5_altbh"), ExtResource("6_7ms3n")])
+name_array = Array[String](["Cat", "Cho", "Jun", "Kin", "Ser", "Dim"])

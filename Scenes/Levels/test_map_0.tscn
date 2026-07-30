@@ -1,0 +1,87 @@
+[gd_scene load_steps=2 format=3 uid="uid://bo37xqcctotbb"]
+
+[ext_resource type="Texture2D" uid="uid://duqdeqij0ocpg" path="res://Assets/Maps/test_map_0.png" id="1_yruef"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Map" type="Sprite2D" parent="."]
+texture = ExtResource("1_yruef")
+centered = false
+
+[node name="BG" type="CanvasLayer" parent="."]
+layer = -128
+
+[node name="Control" type="Control" parent="BG"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+metadata/_edit_use_anchors_ = true
+
+[node name="ColorRect" type="ColorRect" parent="BG/Control"]
+z_index = -999
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.775063, 0.775063, 0.775063, 1)
+
+[node name="Area2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(640, 360)
+polygon = PackedVector2Array(-41, -73, -41, -70.8, -43.8, -68, -46, -68, -46, -63, -47, -63, -49, 17.9, -89, 16, -119.2, 16, -161.4, 25, -166.9, 25, -171.9, 31, -174, 31, -174, 36, -175.4, 38.5, -174, 39.8, -174, 45, -169, 48.9, -169, 51.2, -148.8, 49, -137.7, 49, -113, 42.5, -94, 43, -58, 43, -58, 44, -46.7, 44, -42, 47.1, -42, 49.3, -26.7, 47, -23.9, 47, -21, 42.6, -21, -67, -26, -71, -26, -73)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(640, 360)
+polygon = PackedVector2Array(106, -55, 106, -50, 111, -50, 111, -55)
+
+[node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(640, 360)
+polygon = PackedVector2Array(108.7, -52.1, 105, -51.9, 105, -47, 100, -28.3, 100, -9.70001, 106, 12, 106, 15.6, 112, 25.5, 112, 27.7, 122, 39.7, 122, 41.9, 133, 50.9, 133, 52.2, 154, 63.2, 154, 64.6, 167, 67.5, 167, 69, 211.4, 69, 221.4, 65, 224.6, 65, 243.6, 53, 245.8, 53, 255.8, 43, 257.1, 43, 266.1, 29, 267.4, 29, 275.4, 8, 276.8, 8, 278.8, -8, 280.2, -8, 275.8, -49, 271.1, -49, 269, -17.1, 269, -13.4, 263, -0.399994, 263, 2.29999, 250, 19.3, 250, 21.1, 232, 37.1, 232, 37.7, 217, 44.7, 217, 45.3, 202, 48.4, 179, 48, 174.5, 48, 151.5, 37, 149.8, 37, 128.9, 15, 128.3, 15, 114.3, -18, 113.7, -18)
+
+[node name="CollisionPolygon2D5" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(640, 360)
+polygon = PackedVector2Array(326, 119, 326, 120.3, 311.6, 123, 308.6, 123, 305, 132.6, 305, 134.6, 311, 143.6, 311, 146, 413, 146, 417, 141, 419, 141, 419, 127, 414, 123, 414, 121)
+
+[node name="CollisionPolygon2D6" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(640, 360)
+polygon = PackedVector2Array(-250, 160.5, -250, 162.7, -250.5, 163, -253.4, 163, -255.4, 168, -257.4, 168, -255, 180.4, -255, 183.1, -248.6, 187, -239.1, 187, -233.1, 180, -230.6, 180, -233, 167.6, -233, 164.4)
+
+[node name="CollisionPolygon2D7" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(640, 360)
+polygon = PackedVector2Array(-178, 164.5, -178, 166.7, -178.5, 167, -181.4, 167, -183.4, 172, -185.4, 172, -183, 184.4, -183, 187.1, -176.6, 191, -167.1, 191, -161.1, 184, -158.6, 184, -161, 171.6, -161, 168.4)
+
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(640, 360)
+polygon = PackedVector2Array(-288, 184.5, -288, 186.7, -288.5, 187, -291.4, 187, -293.4, 192, -295.4, 192, -293, 204.4, -293, 207.1, -286.6, 211, -277.1, 211, -271.1, 204, -268.6, 204, -271, 191.6, -271, 188.4)
+
+[node name="CollisionPolygon2D9" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(640, 360)
+polygon = PackedVector2Array(-214, 190.5, -214, 192.7, -214.5, 193, -217.4, 193, -219.4, 198, -221.4, 198, -219, 210.4, -219, 213.1, -212.6, 217, -203.1, 217, -197.1, 210, -194.6, 210, -197, 197.6, -197, 194.4)
+
+[node name="CollisionPolygon2D14" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(20480, 11520)
+polygon = PackedVector2Array(-19479, -11324, -19511, -11321, -19539, -11327, -19551, -11344, -19568, -11356, -19596, -11397, -19648, -11424, -19697, -11426, -19741, -11413, -19775, -11392, -19810, -11380, -19841, -11357, -19862, -11345, -19882, -11344, -19893, -11313, -19906, -11352, -19941, -11369, -19984, -11374, -20021, -11366, -20053, -11331, -20057, -11370, -20105, -11386, -20147, -11365, -20184, -11365, -20110, -11591, -19427, -11569)
+
+[node name="CollisionPolygon2D13" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(10240, 5760)
+polygon = PackedVector2Array(-9274, -5107, -9252, -5112, -9233, -5160, -9201, -5151, -9152, -5153, -9115, -5153, -9077, -5160, -9048, -5187, -9031, -5222, -9031, -5259, -9033, -5303, -9050, -5328, -9077, -5353, -9118, -5368, -9147, -5374, -9171, -5374, -9139, -5413, -9120, -5442, -9118, -5481, -9133, -5515, -9178, -5547, -9212, -5553, -9298, -5569, -9268, -5821, -8797, -5807, -8840, -4966, -9322, -4928)
+
+[node name="CollisionPolygon2D12" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(5120, 2880)
+polygon = PackedVector2Array(-5136, -2411, -5004, -2405, -4973, -2277, -4946, -2277, -4933, -2269, -4912, -2277, -4879, -2280, -4858, -2281, -4842, -2289, -4813, -2289, -4787, -2274, -4759, -2250, -4748, -2238, -4701, -2233, -4651, -2227, -4629, -2222, -4612, -2248, -4583, -2271, -4541, -2296, -4505, -2303, -4460, -2303, -4419, -2291, -4385, -2272, -4353, -2249, -4346, -2237, -4300, -2234, -4245, -2223, -4201, -2217, -4166, -2225, -4136, -2227, -4134, -2128, -5153, -2120)
+
+[node name="CollisionPolygon2D11" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(2560, 1440)
+polygon = PackedVector2Array(-2519, -1257, -2574, -1252, -2576, -958, -2439, -957, -2454, -997, -2332, -1001, -2286, -1001, -2227, -1019, -2195, -1037, -2243, -1044, -2297, -1043, -2320, -1057, -2325, -1086, -2322, -1116, -2311, -1136, -2272, -1143, -2231, -1145, -2195, -1145, -2215, -1162, -2261, -1177, -2289, -1186, -2306, -1166, -2343, -1148, -2377, -1141, -2408, -1141, -2444, -1151, -2477, -1161, -2510, -1196, -2520, -1228)
+
+[node name="CollisionPolygon2D10" type="CollisionPolygon2D" parent="Area2D"]
+position = Vector2(1280, 720)
+polygon = PackedVector2Array(-978, -568, -979, -608, -1003, -654, -1025, -679, -1059, -691, -1099, -697, -1159, -684, -1201, -662, -1232, -623, -1245, -574, -1240, -531, -1293, -529, -1298, -738, -915, -742)

@@ -1,0 +1,30 @@
+[gd_scene load_steps=3 format=3 uid="uid://ce6ajnhc2daxl"]
+
+[ext_resource type="Script" uid="uid://be5joa4o7l2iu" path="res://Scripts/Timer.gd" id="1_ycw00"]
+[ext_resource type="Theme" uid="uid://boi871npo5p3b" path="res://Resources/Themes/UITheme.tres" id="2_4hjkw"]
+
+[node name="Timer" type="CanvasLayer"]
+script = ExtResource("1_ycw00")
+
+[node name="CanvasLayer" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="CanvasLayer"]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 1152.0
+offset_top = -31.0
+offset_right = 1258.0
+offset_bottom = -8.0
+grow_vertical = 0
+theme = ExtResource("2_4hjkw")
+theme_override_font_sizes/font_size = 16
+text = "00:00:00"
+vertical_alignment = 1

@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://b63l3f7yysce1"]
+
+[ext_resource type="Theme" uid="uid://boi871npo5p3b" path="res://Resources/Themes/UITheme.tres" id="1_yx022"]
+[ext_resource type="Script" uid="uid://bhh6iwoy3owe6" path="res://Scripts/PlayerMoneyScript.gd" id="2_6nbbj"]
+
+[node name="Money" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_yx022")
+script = ExtResource("2_6nbbj")

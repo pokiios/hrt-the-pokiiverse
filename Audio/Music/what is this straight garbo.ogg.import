@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c1xva5d83tkw6"
+path="res://.godot/imported/what is this straight garbo.ogg-657ae5d428cb4d1c6d52ea3dfd54d989.oggvorbisstr"
+
+[deps]
+
+source_file="res://Audio/Music/what is this straight garbo.ogg"
+dest_files=["res://.godot/imported/what is this straight garbo.ogg-657ae5d428cb4d1c6d52ea3dfd54d989.oggvorbisstr"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=130.0
+beat_count=0
+bar_beats=4

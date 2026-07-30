@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=3 uid="uid://b7e1iybkcihir"]
+
+[ext_resource type="Script" path="res://Scripts/MusicPlayer.gd" id="1_fn01g"]
+[ext_resource type="AudioStream" uid="uid://c1xva5d83tkw6" path="res://Audio/Music/what is this straight garbo.ogg" id="2_ptvgl"]
+[ext_resource type="AudioStream" uid="uid://pb7ebhl4ut8e" path="res://Audio/Music/RAAAAAAAAAAH.ogg" id="3_3j0qk"]
+
+[node name="MusicPlayer" type="AudioStreamPlayer2D"]
+bus = &"Music"
+script = ExtResource("1_fn01g")
+music_playlist = Array[AudioStream]([ExtResource("2_ptvgl"), ExtResource("3_3j0qk")])

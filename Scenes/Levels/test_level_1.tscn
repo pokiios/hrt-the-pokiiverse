@@ -1,0 +1,121 @@
+[gd_scene load_steps=31 format=3 uid="uid://8ivbxqgh4mhr"]
+
+[ext_resource type="Script" uid="uid://c62jk0dnra2kw" path="res://Scripts/LevelCode.gd" id="1_7ql8k"]
+[ext_resource type="PackedScene" uid="uid://ce6ajnhc2daxl" path="res://Scenes/timer.tscn" id="2_5e6ip"]
+[ext_resource type="PackedScene" uid="uid://cbeyvm4tb4x17" path="res://Scenes/Menus/betting_scene.tscn" id="3_5e6ip"]
+[ext_resource type="PackedScene" uid="uid://copgf2y04ehj7" path="res://Scenes/Levels/winner_text_ui.tscn" id="3_ehn85"]
+[ext_resource type="PackedScene" uid="uid://cpn7fb2x7ujxg" path="res://Scenes/Menus/TransitionScene.tscn" id="4_x1umc"]
+[ext_resource type="Theme" uid="uid://boi871npo5p3b" path="res://Resources/Themes/UITheme.tres" id="5_5e6ip"]
+[ext_resource type="PackedScene" uid="uid://dkenti6tmn4uq" path="res://Scenes/Levels/test_map_1.tscn" id="5_7ql8k"]
+[ext_resource type="PackedScene" uid="uid://cftobitasi2kp" path="res://Scenes/Characters/trophy.tscn" id="6_7fme3"]
+[ext_resource type="PackedScene" uid="uid://cevflurdmk345" path="res://Scenes/Characters/Creature.tscn" id="7_1o1t0"]
+[ext_resource type="Texture2D" uid="uid://b46vfq3ormj4v" path="res://Assets/Character/Test/test_sprite_up.png" id="8_lv0lu"]
+[ext_resource type="Texture2D" uid="uid://cegldqx8jeve0" path="res://Assets/Character/Test/test_sprite_down.png" id="9_c5m3p"]
+[ext_resource type="Texture2D" uid="uid://boygkss28hwhe" path="res://Assets/Character/Test/test_sprite_left.png" id="10_w28a2"]
+[ext_resource type="Texture2D" uid="uid://ctfhm5q7ekfqy" path="res://Assets/Character/Test/test_sprite_right.png" id="11_jeex8"]
+[ext_resource type="Texture2D" uid="uid://c0m25y6blj6rm" path="res://Assets/Character/Juno/Juno_up.png" id="12_isk4i"]
+[ext_resource type="Texture2D" uid="uid://bbxpn1lf2in2i" path="res://Assets/Character/Juno/Juno_down.png" id="13_18hpq"]
+[ext_resource type="Texture2D" uid="uid://c3cagooypxraj" path="res://Assets/Character/Juno/Juno_left.png" id="14_5ns8b"]
+[ext_resource type="Texture2D" uid="uid://cn40ffg4tf2v8" path="res://Assets/Character/Juno/Juno_right.png" id="15_dvyba"]
+[ext_resource type="Texture2D" uid="uid://b68rl6ncvo38m" path="res://Assets/Character/Catigern/Catigern_up.png" id="16_nqsar"]
+[ext_resource type="Texture2D" uid="uid://ks6d4i1yto3e" path="res://Assets/Character/Catigern/Catigern_down.png" id="17_egdxb"]
+[ext_resource type="Texture2D" uid="uid://clyqgijquwcuf" path="res://Assets/Character/Catigern/Catigern_left.png" id="18_n1wnv"]
+[ext_resource type="Texture2D" uid="uid://b6q4qqmyi5b4g" path="res://Assets/Character/Catigern/Catigern_right.png" id="19_3ewy8"]
+[ext_resource type="Texture2D" uid="uid://dhh8bcogf06e" path="res://Assets/Character/Kingston/kingston_up.png" id="20_pu8yh"]
+[ext_resource type="Texture2D" uid="uid://drc8gtgqksk1m" path="res://Assets/Character/Kingston/kingston_down.png" id="21_q837w"]
+[ext_resource type="Texture2D" uid="uid://bx3rfcjtkchq4" path="res://Assets/Character/Kingston/kingston_left.png" id="22_bk4pw"]
+[ext_resource type="Texture2D" uid="uid://4d0uu6qnb4w" path="res://Assets/Character/Kingston/kingston_right.png" id="23_jvpo0"]
+[ext_resource type="Texture2D" uid="uid://d3ee7bxn5ft0j" path="res://Assets/Character/Chomer/chomer_up.png" id="24_2lcyy"]
+[ext_resource type="Texture2D" uid="uid://du7dpmb4rxql2" path="res://Assets/Character/Chomer/chomer_down.png" id="25_10fy4"]
+[ext_resource type="Texture2D" uid="uid://3a4w5pvr040v" path="res://Assets/Character/Chomer/chomer_left.png" id="26_odqxh"]
+[ext_resource type="Texture2D" uid="uid://b3ko42m6rftj4" path="res://Assets/Character/Chomer/chomer_right.png" id="27_gby55"]
+[ext_resource type="Texture2D" uid="uid://5jdvjk851of8" path="res://Assets/Character/Sergei/Sergei_up.png" id="28_ldwtt"]
+
+[node name="TestLevel1" type="Node2D"]
+script = ExtResource("1_7ql8k")
+level_music = 1
+
+[node name="Timer" parent="." instance=ExtResource("2_5e6ip")]
+
+[node name="WinnerTextUi" parent="Timer" instance=ExtResource("3_ehn85")]
+z_index = 999
+metadata/_edit_use_anchors_ = true
+
+[node name="TransitionRect" parent="Timer" instance=ExtResource("4_x1umc")]
+process_mode = 3
+visible = false
+metadata/_edit_use_anchors_ = true
+
+[node name="BettingScene" parent="Timer" instance=ExtResource("3_5e6ip")]
+
+[node name="Label2" type="Label" parent="Timer"]
+z_index = 999
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -53.0
+offset_bottom = 39.0
+grow_horizontal = 0
+theme = ExtResource("5_5e6ip")
+theme_override_font_sizes/font_size = 32
+text = "$0"
+
+[node name="TestMap1" parent="." instance=ExtResource("5_7ql8k")]
+
+[node name="Trophy" parent="." instance=ExtResource("6_7fme3")]
+process_mode = 3
+position = Vector2(938, 621)
+
+[node name="Creature" parent="." instance=ExtResource("7_1o1t0")]
+position = Vector2(109, 266)
+moveSpeed = 97.5
+charName = "Dim"
+sprite_up = ExtResource("8_lv0lu")
+sprite_down = ExtResource("9_c5m3p")
+sprite_left = ExtResource("10_w28a2")
+sprite_right = ExtResource("11_jeex8")
+
+[node name="Creature2" parent="." instance=ExtResource("7_1o1t0")]
+position = Vector2(56, 148)
+moveSpeed = 97.5
+charName = "Jun"
+sprite_up = ExtResource("12_isk4i")
+sprite_down = ExtResource("13_18hpq")
+sprite_left = ExtResource("14_5ns8b")
+sprite_right = ExtResource("15_dvyba")
+
+[node name="Creature3" parent="." instance=ExtResource("7_1o1t0")]
+position = Vector2(100, 336)
+moveSpeed = 97.5
+charName = "Cat"
+sprite_up = ExtResource("16_nqsar")
+sprite_down = ExtResource("17_egdxb")
+sprite_left = ExtResource("18_n1wnv")
+sprite_right = ExtResource("19_3ewy8")
+
+[node name="Creature4" parent="." instance=ExtResource("7_1o1t0")]
+position = Vector2(48, 238)
+moveSpeed = 97.5
+charName = "kin"
+sprite_up = ExtResource("20_pu8yh")
+sprite_down = ExtResource("21_q837w")
+sprite_left = ExtResource("22_bk4pw")
+sprite_right = ExtResource("23_jvpo0")
+
+[node name="Creature5" parent="." instance=ExtResource("7_1o1t0")]
+position = Vector2(178, 230)
+moveSpeed = 97.5
+charName = "cho"
+sprite_up = ExtResource("24_2lcyy")
+sprite_down = ExtResource("25_10fy4")
+sprite_left = ExtResource("26_odqxh")
+sprite_right = ExtResource("27_gby55")
+
+[node name="Creature6" parent="." instance=ExtResource("7_1o1t0")]
+position = Vector2(125, 172)
+moveSpeed = 97.5
+charName = "Ser"
+sprite_up = ExtResource("28_ldwtt")
+sprite_down = ExtResource("28_ldwtt")
+sprite_left = ExtResource("28_ldwtt")
+sprite_right = ExtResource("28_ldwtt")

@@ -1,0 +1,120 @@
+[gd_scene load_steps=5 format=3 uid="uid://cbeyvm4tb4x17"]
+
+[ext_resource type="Theme" uid="uid://boi871npo5p3b" path="res://Resources/Themes/UITheme.tres" id="1_lbuxi"]
+[ext_resource type="Resource" uid="uid://b3biox05fe6ua" path="res://Resources/BettingArrayTest.tres" id="2_7jo0x"]
+[ext_resource type="Script" uid="uid://c4vxv2q2enqxc" path="res://Scenes/Menus/BettingButton.gd" id="2_c6bwk"]
+[ext_resource type="Theme" uid="uid://daxfirx0d83o2" path="res://Resources/Themes/BettingButtonTheme.tres" id="4_qbje7"]
+
+[node name="BettingScene" type="Control"]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_lbuxi")
+script = ExtResource("2_c6bwk")
+bettingResource = ExtResource("2_7jo0x")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.32549)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.173828
+anchor_top = -0.0333333
+anchor_right = 0.826172
+anchor_bottom = 1.03333
+offset_top = 24.0
+offset_bottom = -24.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme = ExtResource("1_lbuxi")
+theme_override_font_sizes/font_size = 56
+text = "PLACE YOUR BETS!!!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme = ExtResource("4_qbje7")
+flat = true
+
+[node name="Button2" type="Button" parent="VBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme = ExtResource("4_qbje7")
+flat = true
+
+[node name="Button3" type="Button" parent="VBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+theme = ExtResource("4_qbje7")
+flat = true
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/VBoxContainer"]
+layout_mode = 2
+alignment = 1
+
+[node name="Button" type="Button" parent="VBoxContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+theme = ExtResource("4_qbje7")
+flat = true
+
+[node name="Button2" type="Button" parent="VBoxContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+theme = ExtResource("4_qbje7")
+flat = true
+
+[node name="Button3" type="Button" parent="VBoxContainer/VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+theme = ExtResource("4_qbje7")
+flat = true
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 6
+
+[node name="TextEdit" type="TextEdit" parent="VBoxContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("4_qbje7")
+text = "
+"
+placeholder_text = "Value Here..."
+
+[node name="Button" type="Button" parent="VBoxContainer/VBoxContainer/HBoxContainer3"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Place
+Bet"
+
+[connection signal="pressed" from="VBoxContainer/VBoxContainer/HBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/VBoxContainer/HBoxContainer/Button2" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="VBoxContainer/VBoxContainer/HBoxContainer/Button3" to="." method="_on_button_3_pressed"]
+[connection signal="pressed" from="VBoxContainer/VBoxContainer/HBoxContainer2/Button" to="." method="_on_button_4_pressed"]
+[connection signal="pressed" from="VBoxContainer/VBoxContainer/HBoxContainer2/Button2" to="." method="_on_button_5_pressed"]
+[connection signal="pressed" from="VBoxContainer/VBoxContainer/HBoxContainer2/Button3" to="." method="_on_button_6_pressed"]
+[connection signal="pressed" from="VBoxContainer/VBoxContainer/HBoxContainer3/Button" to="." method="_on_bet_button_pressed"]
